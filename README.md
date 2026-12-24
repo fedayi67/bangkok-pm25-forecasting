@@ -51,5 +51,5 @@ To re-run the research notebooks, install `requirements-dev.txt`, open `notebook
 
 Course project for Computer Programming for Data Science and AI at the Asian Institute of Technology, 2026.
 
-- **Ahmad Jawid Fedayi:** data preparation, experiments, models and this pipeline
-- **Han Htoo Zaw:** web app and deployment (not in this repository)
+- **Ahmad Jawid Fedayi:** all the machine learning: data preparation, experiments, models, testing and this pipeline
+- **Han Htoo Zaw:** web app, deployment and reporting (not in this repository)
