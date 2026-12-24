@@ -1,0 +1,10 @@
+,MAE,MAE,MAE,MAE,MAE episode days,MAE episode days,MAE episode days,MAE episode days
+strategy,Ignore the sensor: neighbour-only model (S6),Ignore the sensor: virtual sensor (S7),Trust the sensor (own data only),Trust the sensor + neighbour features,Ignore the sensor: neighbour-only model (S6),Ignore the sensor: virtual sensor (S7),Trust the sensor (own data only),Trust the sensor + neighbour features
+noise (± %),,,,,,,,
+0,6.750,6.160,5.549,5.469,10.991,10.476,9.673,9.531
+10,6.750,6.160,5.900,5.755,10.991,10.476,10.251,10.007
+20,6.750,6.160,6.772,6.462,10.991,10.476,11.567,11.113
+30,6.750,6.160,7.971,7.453,10.991,10.476,13.279,12.507
+40,6.750,6.160,9.337,8.570,10.991,10.476,15.666,14.479
+50,6.750,6.160,10.664,9.709,10.991,10.476,17.195,15.777
+75,6.750,6.160,14.114,12.710,10.991,10.476,23.239,20.992

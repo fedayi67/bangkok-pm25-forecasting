@@ -1,0 +1,25 @@
+drift by 30 Jun (%),strategy,MAE,MAE episode days,Hit rate (>37.5),False-alarm ratio
+-40,Trust the sensor,7.604,13.390,0.587,0.149
+-40,Always re-calibrate with neighbours,6.166,11.077,0.712,0.183
+-40,"Detect drift, then re-calibrate",6.474,11.838,0.680,0.176
+-40,Ignore the sensor: virtual sensor (S7),6.160,10.476,0.724,0.156
+-20,Trust the sensor,6.320,11.405,0.681,0.147
+-20,Always re-calibrate with neighbours,6.069,10.722,0.741,0.190
+-20,"Detect drift, then re-calibrate",6.372,11.344,0.698,0.177
+-20,Ignore the sensor: virtual sensor (S7),6.160,10.476,0.724,0.156
+0,Trust the sensor,5.549,9.673,0.767,0.159
+0,Always re-calibrate with neighbours,6.005,10.429,0.761,0.189
+0,"Detect drift, then re-calibrate",5.910,10.424,0.745,0.179
+0,Ignore the sensor: virtual sensor (S7),6.160,10.476,0.724,0.156
+20,Trust the sensor,5.494,8.375,0.841,0.182
+20,Always re-calibrate with neighbours,5.969,10.195,0.771,0.193
+20,"Detect drift, then re-calibrate",5.877,9.357,0.802,0.193
+20,Ignore the sensor: virtual sensor (S7),6.160,10.476,0.724,0.156
+40,Trust the sensor,6.053,7.692,0.889,0.216
+40,Always re-calibrate with neighbours,5.945,9.992,0.780,0.193
+40,"Detect drift, then re-calibrate",5.879,9.241,0.818,0.200
+40,Ignore the sensor: virtual sensor (S7),6.160,10.476,0.724,0.156
+80,Trust the sensor,8.326,8.437,0.945,0.312
+80,Always re-calibrate with neighbours,5.935,9.700,0.802,0.194
+80,"Detect drift, then re-calibrate",6.018,9.498,0.815,0.202
+80,Ignore the sensor: virtual sensor (S7),6.160,10.476,0.724,0.156

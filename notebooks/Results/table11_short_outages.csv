@@ -1,0 +1,16 @@
+outage,days,strategy,MAE,MAE episode days
+1 day,1,Carry forward,7.629,12.994
+1 day,1,Fill from neighbours,5.933,10.190
+1 day,1,Switch to neighbour-only model (S6),6.750,10.991
+2 days,2,Carry forward,8.564,14.760
+2 days,2,Fill from neighbours,5.886,10.129
+2 days,2,Switch to neighbour-only model (S6),6.750,10.991
+3 days,3,Carry forward,8.715,14.200
+3 days,3,Fill from neighbours,5.893,10.163
+3 days,3,Switch to neighbour-only model (S6),6.750,10.991
+5 days,5,Carry forward,9.425,16.327
+5 days,5,Fill from neighbours,5.913,10.194
+5 days,5,Switch to neighbour-only model (S6),6.750,10.991
+7 days,7,Carry forward,10.133,17.706
+7 days,7,Fill from neighbours,5.938,10.265
+7 days,7,Switch to neighbour-only model (S6),6.750,10.991

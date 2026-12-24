@@ -1,0 +1,4 @@
+,MAE,RMSE,R2,MAE episode days,RMSE episode days,Hit rate (>37.5),False-alarm ratio
+Persistence,5.777,8.837,0.728,9.548,13.081,0.818,0.181
+Operational Lasso (day-t weather),5.549,8.072,0.773,9.673,12.246,0.767,0.159
+Oracle Lasso (+ actual t+1 weather),5.270,7.566,0.800,8.420,11.101,0.811,0.154

@@ -1,0 +1,9 @@
+,MAE,RMSE,R2,MAE episode days,RMSE episode days,Hit rate (>37.5),False-alarm ratio
+S0. Sensor working (reference),5.549,8.072,0.773,9.673,12.246,0.767,0.159
+S1. Sensor down: climatology,12.305,17.156,-0.026,24.058,28.085,0.302,0.511
+S2. Sensor down: weather + calendar,9.472,13.201,0.393,16.433,20.308,0.517,0.295
+S3. Sensor down: copy the neighbours,7.610,11.018,0.577,11.649,15.681,0.750,0.200
+S4. Sensor down: + plain neighbour mean,7.114,10.487,0.617,11.990,15.588,0.637,0.178
+S5. Sensor down: + wind-aware neighbour means,6.757,10.085,0.645,11.142,14.791,0.766,0.148
+S6. Sensor down: + all neighbour features,6.750,10.047,0.648,10.991,14.678,0.767,0.154
+S7. Sensor down: virtual sensor from neighbours + normal model,6.160,8.950,0.721,10.476,13.364,0.724,0.156

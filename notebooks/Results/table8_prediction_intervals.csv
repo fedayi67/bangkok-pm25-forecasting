@@ -1,0 +1,4 @@
+scenario,"raw coverage, all days","raw coverage, episode days","calibrated coverage, all days","calibrated coverage, episode days","calibrated width, all days (µg/m³)","calibrated width, episode days (µg/m³)"
+Sensor working,0.631,0.507,0.798,0.715,16.699,23.995
+Sensor down + neighbours,0.523,0.370,0.728,0.526,17.654,24.646
+"Sensor down, no neighbours",0.378,0.311,0.619,0.511,22.220,32.115

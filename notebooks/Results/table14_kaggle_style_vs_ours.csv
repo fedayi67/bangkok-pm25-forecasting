@@ -1,0 +1,11 @@
+model,setup,test rows,MAE,RMSE,R2,persistence MAE (same rows),persistence R2 (same rows),model vs persistence (%)
+Lasso,A. Random 80/20 split,2990,4.238,6.060,0.815,4.616,0.764,-8.189
+Lasso,B. Random split + next-day weather,2990,3.958,5.639,0.840,4.616,0.764,-14.238
+Lasso,C. Random split + same-day neighbours,2990,2.436,3.516,0.938,4.616,0.764,-47.223
+Lasso,D. Random 5-fold cross-validation,14949,4.246,6.210,0.805,4.652,0.750,-8.718
+Lasso,"E. Ours: chronological, test Jan–Jun 2023",2084,5.549,8.072,0.773,5.777,0.728,-3.948
+Random Forest,A. Random 80/20 split,2990,3.184,4.576,0.895,4.616,0.764,-31.016
+Random Forest,B. Random split + next-day weather,2990,2.885,4.228,0.910,4.616,0.764,-37.504
+Random Forest,C. Random split + same-day neighbours,2990,2.203,3.304,0.945,4.616,0.764,-52.280
+Random Forest,D. Random 5-fold cross-validation,14949,3.178,4.648,0.891,4.652,0.750,-31.683
+Random Forest,"E. Ours: chronological, test Jan–Jun 2023",2084,5.674,8.422,0.753,5.777,0.728,-1.783

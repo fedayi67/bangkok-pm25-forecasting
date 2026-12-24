@@ -1,0 +1,13 @@
+method,Recall (hit rate),Precision,F1,False-alarm ratio,Balanced accuracy,Missed polluted days,False alarms,Warnings issued,PR-AUC,ROC-AUC
+Persistence (today > 37.5),0.818,0.819,0.819,0.181,0.871,112.000,111.000,614.000,,
+"Persistence (today > 34, tuned for F1)",0.886,0.777,0.828,0.223,0.890,70.000,156.000,701.000,,
+"Persistence (today > 29.5, tuned for ≥90% recall)",0.950,0.673,0.788,0.327,0.878,31.000,284.000,868.000,,
+Climatology (usual level > 37.5),0.302,0.489,0.374,0.511,0.585,429.000,194.000,380.000,,
+Forecast > 37.5,0.767,0.841,0.803,0.159,0.853,143.000,89.000,561.000,,
+Forecast > 35.5 (cut-off tuned on validation),0.837,0.806,0.821,0.194,0.876,100.000,124.000,639.000,,
+Gradient Boosting (balanced),0.846,0.782,0.812,0.218,0.873,95.000,145.000,665.000,0.869,0.947
+"Gradient Boosting (public-health, ≥90% recall on val)",0.924,0.710,0.803,0.290,0.883,47.000,232.000,800.000,0.869,0.947
+Logistic regression (balanced),0.849,0.752,0.798,0.248,0.866,93.000,172.000,694.000,0.866,0.947
+"Logistic regression (public-health, ≥90% recall on val)",0.911,0.715,0.801,0.285,0.879,55.000,223.000,783.000,0.866,0.947
+Random Forest (balanced),0.906,0.774,0.834,0.226,0.897,58.000,163.000,720.000,0.843,0.948
+"Random Forest (public-health, ≥90% recall on val)",0.933,0.725,0.816,0.275,0.892,41.000,218.000,792.000,0.843,0.948

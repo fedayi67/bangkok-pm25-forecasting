@@ -1,0 +1,6 @@
+history days,MAE,MAE episode days,seen-station model MAE (reference),persistence MAE (reference)
+0,5.555,9.364,5.545,5.773
+7,5.554,9.366,5.545,5.773
+30,5.553,9.371,5.545,5.773
+90,5.552,9.371,5.545,5.773
+365,5.546,9.366,5.545,5.773

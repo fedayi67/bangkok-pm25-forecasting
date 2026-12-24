@@ -1,0 +1,6 @@
+,MAE,MAE,MAE,MAE episode days,MAE episode days,MAE episode days
+days missing,10%,30%,50%,10%,30%,50%
+strategy,,,,,,
+Carry forward,5.718,6.255,6.999,9.971,10.664,11.645
+Fill from neighbours,5.585,5.665,5.757,9.733,9.785,10.037
+Switch to neighbour-only model on missing days,5.668,5.957,6.151,9.809,10.035,10.335

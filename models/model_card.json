@@ -1,0 +1,51 @@
+{
+  "trained_on": "2020-01-08 to 2022-12-31",
+  "selected_on": "2022-01-01 to 2022-06-30 (models trained on data up to 2021-12-31)",
+  "sklearn_version": "1.9.1",
+  "forecaster": {
+    "family": "Lasso",
+    "setting": "alpha=0.05",
+    "target": "level",
+    "n_features": 40,
+    "val_MAE": 4.4643610112097125,
+    "val_MAE_persistence": 5.10591504440188,
+    "val_MAE_best_per_family": {
+      "Gradient Boosting": 4.6538,
+      "KNN": 5.5337,
+      "Lasso": 4.4644,
+      "Random Forest": 4.7686,
+      "Ridge": 4.5648,
+      "SVR": 4.8394
+    }
+  },
+  "sensor_down": {
+    "method": "virtual_sensor",
+    "val_MAE": {
+      "virtual_sensor": 4.861607322699645,
+      "neighbour_only_model": 5.475130939005506,
+      "no_neighbours": 8.080562188328523
+    },
+    "neighbour_only_model": "Random Forest (min_leaf=5, max_features=0.5, target=level)"
+  },
+  "intervals": {
+    "sensor_working": {
+      "conformal_widening": 0.28647625258140585
+    },
+    "sensor_down": {
+      "conformal_widening": 0.2909238156105607
+    }
+  },
+  "warning_classifier": {
+    "family": "Logistic regression",
+    "setting": "C=0.01",
+    "val_PR_AUC": 0.6540369619881741,
+    "threshold_balanced": 0.6700000000000002,
+    "threshold_public_health": 0.5300000000000001
+  },
+  "outage_classifier": {
+    "family": "Random Forest",
+    "setting": "min_leaf=20, max_features=0.5",
+    "threshold_balanced": 0.4350000000000001,
+    "threshold_public_health": 0.26000000000000006
+  }
+}

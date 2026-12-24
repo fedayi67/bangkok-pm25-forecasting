@@ -1,0 +1,7 @@
+,Recall (hit rate),Precision,F1,False-alarm ratio,Balanced accuracy,Missed polluted days,False alarms,Warnings issued,PR-AUC,ROC-AUC
+Sensor working: Logistic regression (balanced),0.849,0.752,0.798,0.248,0.866,93.000,172.000,694.000,0.866,0.947
+Neighbour rule: neighbours today > 37.5,0.750,0.800,0.774,0.200,0.836,154.000,115.000,576.000,,
+"Sensor down, no neighbours (balanced)",0.602,0.625,0.613,0.375,0.725,245.000,222.000,592.000,0.675,0.837
+"Sensor down, no neighbours (public-health)",0.756,0.525,0.620,0.475,0.735,150.000,421.000,886.000,0.675,0.837
+Sensor down + neighbours (balanced),0.854,0.701,0.770,0.299,0.851,90.000,224.000,749.000,0.808,0.916
+Sensor down + neighbours (public-health),0.933,0.576,0.712,0.424,0.823,41.000,423.000,997.000,0.808,0.916

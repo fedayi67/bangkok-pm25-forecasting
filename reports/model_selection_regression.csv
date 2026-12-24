@@ -1,0 +1,35 @@
+family,setting,target,val_MAE
+Ridge,"alpha=0.1, target=level",level,4.6194
+Ridge,"alpha=0.1, target=log",log,5.0801
+Ridge,"alpha=1, target=level",level,4.6173
+Ridge,"alpha=1, target=log",log,5.0797
+Ridge,"alpha=10, target=level",level,4.6039
+Ridge,"alpha=10, target=log",log,5.0759
+Ridge,"alpha=100, target=level",level,4.5648
+Ridge,"alpha=100, target=log",log,5.0451
+Lasso,alpha=0.01,level,4.5381
+Lasso,alpha=0.05,level,4.4644
+Lasso,alpha=0.1,level,4.4810
+Lasso,alpha=0.5,level,4.5345
+KNN,k=10,level,5.8407
+KNN,k=25,level,5.6783
+KNN,k=50,level,5.5337
+SVR,C=3,level,4.8394
+SVR,C=10,level,5.2940
+SVR,C=30,level,5.9942
+Random Forest,"min_leaf=1, max_features=0.5, target=level",level,4.8271
+Random Forest,"min_leaf=1, max_features=0.5, target=change",change,4.8743
+Random Forest,"min_leaf=1, max_features=1.0, target=level",level,4.8342
+Random Forest,"min_leaf=1, max_features=1.0, target=change",change,4.9776
+Random Forest,"min_leaf=5, max_features=0.5, target=level",level,4.7686
+Random Forest,"min_leaf=5, max_features=0.5, target=change",change,4.8193
+Random Forest,"min_leaf=5, max_features=1.0, target=level",level,4.7891
+Random Forest,"min_leaf=5, max_features=1.0, target=change",change,4.9435
+Gradient Boosting,"trees=300, leaves=15, target=level",level,4.6538
+Gradient Boosting,"trees=300, leaves=15, target=change",change,4.7134
+Gradient Boosting,"trees=300, leaves=31, target=level",level,4.8010
+Gradient Boosting,"trees=300, leaves=31, target=change",change,4.8398
+Gradient Boosting,"trees=600, leaves=15, target=level",level,4.7098
+Gradient Boosting,"trees=600, leaves=15, target=change",change,4.7513
+Gradient Boosting,"trees=600, leaves=31, target=level",level,4.8322
+Gradient Boosting,"trees=600, leaves=31, target=change",change,4.9018

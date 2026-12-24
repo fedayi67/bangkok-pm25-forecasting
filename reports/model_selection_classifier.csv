@@ -1,0 +1,12 @@
+family,setting,val_PR_AUC
+Logistic regression,C=0.01,0.6540
+Logistic regression,C=0.1,0.6281
+Logistic regression,C=1.0,0.6073
+Random Forest,"min_leaf=5, max_features=0.5",0.6213
+Random Forest,"min_leaf=5, max_features=1.0",0.5957
+Random Forest,"min_leaf=20, max_features=0.5",0.6472
+Random Forest,"min_leaf=20, max_features=1.0",0.6200
+Gradient Boosting,"trees=200, leaves=15",0.6280
+Gradient Boosting,"trees=200, leaves=31",0.6461
+Gradient Boosting,"trees=500, leaves=15",0.6486
+Gradient Boosting,"trees=500, leaves=31",0.6518

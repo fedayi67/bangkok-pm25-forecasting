@@ -1,0 +1,4 @@
+,MAE,RMSE,R2,MAE episode days,RMSE episode days,Hit rate (>37.5),False-alarm ratio
+Own data only,5.549,8.072,0.773,9.673,12.246,0.767,0.159
++ basic neighbour features,5.546,8.070,0.773,9.665,12.241,0.769,0.157
++ all neighbour features,5.469,7.950,0.780,9.531,12.096,0.780,0.156

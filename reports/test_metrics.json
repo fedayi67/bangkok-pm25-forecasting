@@ -1,0 +1,174 @@
+{
+  "test_period": "2023-01-01 to 2023-06-29",
+  "test_forecasts": 2084,
+  "share_above_37.5": 0.29510556621880996,
+  "severe_episode_threshold": 39.82121212121212,
+  "forecast": {
+    "persistence (tomorrow = today)": {
+      "MAE": 5.776990312671716,
+      "RMSE": 8.836863320060212,
+      "R2": 0.7278327761988213,
+      "MAE_severe_episode_days": 9.547731872647828,
+      "hit_rate_above_37.5": 0.8178861788617886,
+      "false_alarm_ratio": 0.18078175895765472
+    },
+    "climatology (usual level for the date)": {
+      "MAE": 12.30503838771593,
+      "RMSE": 17.15599617746278,
+      "R2": -0.025820631339440014,
+      "MAE_severe_episode_days": 24.058333333333334,
+      "hit_rate_above_37.5": 0.3024390243902439,
+      "false_alarm_ratio": 0.5105263157894737
+    },
+    "chosen model: Lasso": {
+      "MAE": 5.548903345423236,
+      "RMSE": 8.072126954872308,
+      "R2": 0.7729008466579899,
+      "MAE_severe_episode_days": 9.67298435461234,
+      "hit_rate_above_37.5": 0.767479674796748,
+      "false_alarm_ratio": 0.1586452762923351
+    },
+    "sensor down: no neighbours": {
+      "MAE": 9.471894630999588,
+      "RMSE": 13.201326706160211,
+      "R2": 0.39260011415477625,
+      "MAE_severe_episode_days": 16.43278775616399,
+      "hit_rate_above_37.5": 0.5170731707317073,
+      "false_alarm_ratio": 0.29490022172949004
+    },
+    "sensor down: neighbour-only model": {
+      "MAE": 6.750054697581537,
+      "RMSE": 10.046817505088491,
+      "R2": 0.6481994006763031,
+      "MAE_severe_episode_days": 10.99059187397766,
+      "hit_rate_above_37.5": 0.767479674796748,
+      "false_alarm_ratio": 0.15412186379928317
+    },
+    "sensor down: virtual sensor": {
+      "MAE": 6.1596708557148565,
+      "RMSE": 8.949872007996195,
+      "R2": 0.7208271393167187,
+      "MAE_severe_episode_days": 10.475840374628701,
+      "hit_rate_above_37.5": 0.7235772357723578,
+      "false_alarm_ratio": 0.1555977229601518
+    }
+  },
+  "outage_accuracy_recovered_by_virtual_sensor_pct": 84.43107654770411,
+  "prediction_intervals_80pct": {
+    "sensor_working": {
+      "coverage_all_days": 0.7975047984644914,
+      "coverage_severe_days": 0.7148148148148148,
+      "mean_width": 16.698541080171758
+    },
+    "sensor_down": {
+      "coverage_all_days": 0.7279270633397313,
+      "coverage_severe_days": 0.5259259259259259,
+      "mean_width": 17.653741616732162
+    }
+  },
+  "warnings": {
+    "persistence: today > 37.5": {
+      "recall": 0.8178861788617886,
+      "precision": 0.8192182410423453,
+      "F1": 0.8185516680227828,
+      "false_alarm_ratio": 0.18078175895765472,
+      "balanced_accuracy": 0.8711622861633654,
+      "missed_polluted_days": 112,
+      "false_alarms": 111,
+      "warnings_issued": 614
+    },
+    "classifier (Logistic regression), balanced": {
+      "recall": 0.848780487804878,
+      "precision": 0.7521613832853026,
+      "F1": 0.7975553857906799,
+      "false_alarm_ratio": 0.2478386167146974,
+      "balanced_accuracy": 0.8658470172176194,
+      "missed_polluted_days": 93,
+      "false_alarms": 172,
+      "warnings_issued": 694,
+      "PR_AUC": 0.8659836720356758
+    },
+    "classifier (Logistic regression), public-health": {
+      "recall": 0.9105691056910569,
+      "precision": 0.7151979565772669,
+      "F1": 0.8011444921316166,
+      "false_alarm_ratio": 0.2848020434227331,
+      "balanced_accuracy": 0.8793825787134658,
+      "missed_polluted_days": 55,
+      "false_alarms": 223,
+      "warnings_issued": 783
+    },
+    "sensor down + neighbours, balanced": {
+      "recall": 0.8536585365853658,
+      "precision": 0.7009345794392523,
+      "F1": 0.7697947214076246,
+      "false_alarm_ratio": 0.29906542056074764,
+      "balanced_accuracy": 0.8505869265636155,
+      "missed_polluted_days": 90,
+      "false_alarms": 224,
+      "warnings_issued": 749
+    },
+    "sensor down + neighbours, public-health": {
+      "recall": 0.9333333333333333,
+      "precision": 0.5757271815446339,
+      "F1": 0.7121588089330024,
+      "false_alarm_ratio": 0.4242728184553661,
+      "balanced_accuracy": 0.822691173133651,
+      "missed_polluted_days": 41,
+      "false_alarms": 423,
+      "warnings_issued": 997
+    }
+  },
+  "check_against_notebooks": {
+    "forecast: chosen model MAE": {
+      "pipeline": 5.5489,
+      "notebooks": 5.549,
+      "difference": -0.0001
+    },
+    "forecast: persistence MAE": {
+      "pipeline": 5.777,
+      "notebooks": 5.777,
+      "difference": -0.0
+    },
+    "sensor down: virtual sensor MAE": {
+      "pipeline": 6.1597,
+      "notebooks": 6.16,
+      "difference": -0.0003
+    },
+    "sensor down: neighbour-only model MAE": {
+      "pipeline": 6.7501,
+      "notebooks": 6.75,
+      "difference": 0.0001
+    },
+    "sensor down: no neighbours MAE": {
+      "pipeline": 9.4719,
+      "notebooks": 9.472,
+      "difference": -0.0001
+    },
+    "interval coverage, sensor working": {
+      "pipeline": 0.7975,
+      "notebooks": 0.798,
+      "difference": -0.0005
+    },
+    "interval coverage, sensor down": {
+      "pipeline": 0.7279,
+      "notebooks": 0.728,
+      "difference": -0.0001
+    },
+    "warning: classifier F1 (balanced)": {
+      "pipeline": 0.7976,
+      "notebooks": 0.798,
+      "difference": -0.0004
+    },
+    "warning: classifier recall (public-health)": {
+      "pipeline": 0.9106,
+      "notebooks": 0.911,
+      "difference": -0.0004
+    },
+    "warning: sensor down + neighbours F1 (balanced)": {
+      "pipeline": 0.7698,
+      "notebooks": 0.77,
+      "difference": -0.0002
+    }
+  }
+}

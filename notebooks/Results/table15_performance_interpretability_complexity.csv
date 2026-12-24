@@ -1,0 +1,7 @@
+model,test MAE,vs persistence (%),train time (s),"forecast time (ms per 1,000)",model size,interpretability
+Ridge,5.620,-2.713,0.017,1.171,40 non-zero coefficients (of 40),High: one weight per input
+Lasso,5.549,-3.948,0.030,0.864,24 non-zero coefficients (of 40),"High: one weight per input, unused inputs set to 0"
+KNN,8.370,44.885,0.083,33.869,"stores all 12,865 training rows",Medium: 'similar past days' can be shown
+SVR,6.338,9.707,6.675,617.726,"9,832 support vectors",Low
+Random Forest,5.674,-1.783,10.164,42.014,"300 trees, 782,012 nodes",Low: feature importance only
+Gradient Boosting,5.708,-1.201,0.526,6.804,"300 trees, 8,700 nodes",Low: feature importance only
